@@ -6,8 +6,9 @@ services:
     restart: always
     ports:
       - "6379:6379"
-    environment:
-      REDIS_PASSWORD: secret
+    command: redis-server --appendonly yes
+    volumes:
+      - redis-data:/data
 
   redis-insight:
     image: redis/redisinsight:latest
@@ -17,7 +18,6 @@ services:
     volumes:
       - redis-insight:/data
 
-# HOST = redis, PORT = 6379, PASSWORD = secret, USERNAME = No user
-
 volumes:
+  redis-data:
   redis-insight:

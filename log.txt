@@ -1,0 +1,8 @@
+
+> aprendev-backend@1.0.0 dev /home/stefano_r/aprenDev/AprenDev-Backend
+> nest start --watch
+
+[2J[3J[H[[90m6:10:15 PM[0m] Starting compilation in watch mode...
+
+[[90m6:10:17 PM[0m] Found 0 errors. Watching for file changes.
+
